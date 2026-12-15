@@ -1,0 +1,1 @@
+@reboot docker compose -f /home/$USER/greenbone-community-edition/compose.yaml up -d
