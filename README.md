@@ -9,9 +9,10 @@
 
 #### Crontabs:
 * Bedrock (Start Minecraft Bedrock at Boot)
-* Java (Start Minecraft Java at Boot)
-* Uptime (Start Uptime Kuma at Boot)
 * ErsatzTV (Start ErsatzTV at Boot)
+* Java (Start Minecraft Java at Boot)
+* OpenVAS (Start OpenVAS Docker at Boot)
+* Uptime (Start Uptime Kuma at Boot)
 
 #### Cyber Security:
 * Vuln (Downloads vulnerable software)
