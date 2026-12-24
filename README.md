@@ -7,9 +7,6 @@
 * Docker (container)
 * ha2busybar (push home assistant data to Busy Bar)
 
-#### Automation:
-* SkyGrid (Minecraft SkyGrid Remastered Map Creator for MacOS)
-
 #### Crontabs:
 * Bedrock (Start Minecraft Bedrock at Boot)
 * Java (Start Minecraft Java at Boot)
@@ -20,7 +17,6 @@
 * Vuln (Downloads vulnerable software)
 
 #### Development:
-* Flipper Build All Apps (Compile All Binaries For User Submitted Flipper Zero Apps)
 * Forgejo (Git)
 * HTTP.Cat (HTTP Status Codes)
 
