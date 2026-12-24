@@ -15,7 +15,7 @@
 * Uptime (Start Uptime Kuma at Boot)
 
 #### Cyber Security:
-* Vuln (Downloads vulnerable software)
+* Vuln (Downloads vulnerable software, if running virtually, allocate at least 4 cores at 8192 megabytes)
 
 #### Development:
 * Forgejo (Git)
