@@ -1,6 +1,8 @@
 import os
 
-os.system("sudo apt update && sudo apt install curl default-jre screen -y")
+os.system("sudo apt update && sudo apt install curl wget default-jre screen -y")
+os.system("wget https://raw.githubusercontent.com/Invizabel/HomeLab/refs/heads/main/Assets/docker_setup.py")
+os.system("python3 docker_setup.py")
 
 # Minecraft log4shell flaw
 os.system("mkdir ~/Minecraft")
