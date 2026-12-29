@@ -26,7 +26,8 @@ wifi:
 
 openthread:
   border_router: {}
-  # tlv: !secret thread_border_router__ota_password   # dataset from HA's preferred Thread network
+  network_name: OpenThread
+  network_key: !secret thread_network_key
 
 text_sensor:
   - platform: openthread_info
