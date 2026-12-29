@@ -13,11 +13,11 @@ logger:
 
 ota:
   - platform: esphome
-    password: !secret thread_border_router__ota_password
+    password: !secret ota_password # Choose a strong password for over the air updates to our esp32-c6 microcontroller
 
 network:
-  enable_ipv4: true
-  enable_ipv6: true
+  enable_ipv4: true # Enable so Home Assistant can talk to our esp32-c6 microcontroller
+  enable_ipv6: true # Enable because Thread requires this
 
 wifi:
   ssid: !secret wifi_ssid
@@ -27,7 +27,7 @@ wifi:
 openthread:
   border_router: {}
   network_name: OpenThread
-  network_key: !secret thread_network_key # Use this command to generate a new unique key: python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
+  network_key: !secret thread_network_key # Use this command to generate a secure unique key (https://docs.python.org/3/library/secrets.html): python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
 
 text_sensor:
   - platform: openthread_info
