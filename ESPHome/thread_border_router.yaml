@@ -16,6 +16,7 @@ ota:
     password: !secret thread_border_router__ota_password
 
 network:
+  enable_ipv4: true
   enable_ipv6: true
 
 wifi:
