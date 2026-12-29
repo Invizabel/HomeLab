@@ -27,7 +27,7 @@ wifi:
 openthread:
   border_router: {}
   network_name: OpenThread
-  network_key: !secret thread_network_key
+  network_key: !secret thread_network_key # Use this command to generate a new unique key: python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
 
 text_sensor:
   - platform: openthread_info
