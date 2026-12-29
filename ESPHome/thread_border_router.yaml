@@ -1,4 +1,4 @@
-# Source: https://www.xda-developers.com/i-turned-an-esp32-into-a-thread-border-router-with-esphome/
+# Source: https://www.xda-developers.com/i-turned-an-esp32-into-a-thread-border-router-with-esphome/ AND https://esphome.io/components/openthread/
 
 esphome:
   name: thread-border-router
@@ -26,7 +26,7 @@ wifi:
 
 openthread:
   border_router: {}
-  tlv: !secret thread_border_router__ota_password   # dataset from HA's preferred Thread network
+  # tlv: !secret thread_border_router__ota_password   # dataset from HA's preferred Thread network
 
 text_sensor:
   - platform: openthread_info
