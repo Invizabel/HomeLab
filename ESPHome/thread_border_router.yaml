@@ -1,4 +1,5 @@
 # Source: https://www.xda-developers.com/i-turned-an-esp32-into-a-thread-border-router-with-esphome/ AND https://esphome.io/components/openthread/
+# Flash with: https://web.esphome.io/
 
 esphome:
   name: thread-border-router
