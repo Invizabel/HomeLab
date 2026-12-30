@@ -24,6 +24,11 @@ wifi:
   password: !secret wifi_password
   # no ap: or captive_portal: - border router mode doesn't allow AP mode
 
+api:
+  port: 8081 # Default OpenThread 
+  encryption:
+    key: !secret api_key # Use this command to generate a secure unique key (https://docs.python.org/3/library/secrets.html): python3 -c "import secrets,base64; print(base64.b64encode(secrets.token_bytes(32)).decode())"
+
 openthread:
   border_router: {}
   network_name: OpenThread
