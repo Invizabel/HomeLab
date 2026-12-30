@@ -13,8 +13,8 @@ logger:
 
 ota:
   - platform: esphome
-    password: !secret ota_password # Choose a strong password for over the air updates to our esp32-c6 microcontroller
-
+    encryption:
+    
 network:
   enable_ipv4: true # Enable so Home Assistant can talk to our esp32-c6 microcontroller
   enable_ipv6: true # Enable because Thread requires this
