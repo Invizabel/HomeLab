@@ -29,12 +29,12 @@
 * WebЯcade (General)
 
 #### ESPHome
-* Thread Border Router (ESP32-C6 Thread Border Router)
+* Thread Border Router (ESP32-C6 Thread Border Router) (Todo)
 
 #### Games:
 * Java (Minecraft Java)
 * Minecraft (Classic)
-* Volor Savanna (Todo)
+* Volor Savanna (Volor Savanna Text Adventure) (Todo)
 
 #### Lifestyle:
 * Mealie (Food)
