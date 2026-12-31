@@ -10,6 +10,15 @@ esp32:
   framework:
     type: esp-idf
 
+# API for ota updates
+api:
+  encryption:
+    key: !secret api_key # python3 -c "import secrets,base64; print(base64.b64encode(secrets.token_bytes(32)).decode())"
+
+ota:
+  - platform: esphome
+    encryption:
+
 network:
   enable_ipv6: true
 
