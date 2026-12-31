@@ -28,6 +28,7 @@ wifi:
   ssid: !secret wifi_ssid
   password: !secret wifi_password
 
+# Use channel 13
 openthread:
   border_router: {}
   network_name: OpenThread
