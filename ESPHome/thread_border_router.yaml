@@ -31,5 +31,5 @@ wifi:
 openthread:
   border_router: {}
   network_name: OpenThread
-  tlv: !secret tlv
+  network_key: !secret thread_network_key # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
   force_dataset: true
