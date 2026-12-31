@@ -10,6 +10,8 @@ esp32:
   framework:
     type: esp-idf
 
+logger:
+
 # API for ota updates
 api:
   encryption:
