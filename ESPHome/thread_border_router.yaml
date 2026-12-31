@@ -30,4 +30,8 @@ wifi:
 # Example OpenThread configuration (ESP32)
 openthread:
   border_router: {}
-  network_key: !secret thread_network_key
+  network_name: OpenThread
+  network_key: !secret thread_network_key # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
+  pan_id: !secret pan_id # python3 -c 'import secrets; print("0x" + secrets.token_hex(2))'
+  ext_pan_id: !secret ext_pan_id # python3 -c 'import secrets; print("0x" + secrets.token_hex(8))'
+  force_dataset: true
