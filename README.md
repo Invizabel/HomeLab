@@ -29,7 +29,7 @@
 * WebЯcade (General)
 
 #### ESPHome
-* Thread Border Router (ESP32-C6 Thread Border Router) (Beta)
+* Thread Border Router (ESP32-C6 Thread Border Router) (Todo)
 
 #### Games:
 * Java (Minecraft Java)
