@@ -32,3 +32,5 @@ openthread:
   border_router: {}
   network_name: OpenThread
   network_key: !secret thread_network_key # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
+  tlv: !secret tlv # python3 -c 'import secrets,struct,time; t=lambda i,v:bytes([i,len(v)])+v; print((t(0x0e,struct.pack(">Q",int(time.time())<<16))+t(0x02,secrets.token_bytes(8))+t(0x07,b"\xfd"+secrets.token_bytes(7))+t(0x05,secrets.token_bytes(16))+t(0x03,b"OpenThread")+t(0x01,struct.pack(">H",secrets.randbelow(65535)))+t(0x04,secrets.token_bytes(16))+t(0x0c,bytes.fromhex("02a0f7f8"))).hex())'
+  force_dataset: true
