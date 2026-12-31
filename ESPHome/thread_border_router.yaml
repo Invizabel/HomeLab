@@ -31,8 +31,8 @@ wifi:
 openthread:
   border_router: {}
   network_name: OpenThread
-  network_key: !secret thread_network_key # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
-  pan_id: !secret pan_id # python3 -c 'import secrets; print("0x" + secrets.token_hex(34))'
-  ext_pan_id: !secret ext_pan_id # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
+  network_key: thread_network_key # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
+  pan_id: pan_id # python3 -c 'import secrets; print("0x" + secrets.token_hex(32))'
+  ext_pan_id: ext_pan_id # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
   pskc: !secret pskc # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
   force_dataset: true
