@@ -10,6 +10,8 @@ esp32:
   framework:
     type: esp-idf
 
+logger:
+
 ota:
   - platform: esphome
     encryption:
