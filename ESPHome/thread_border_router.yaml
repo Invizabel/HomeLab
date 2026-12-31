@@ -29,6 +29,7 @@ wifi:
   password: !secret wifi_password
 
 openthread:
+  border_router: {}
   device_type: FTD
   channel: 13
   network_name: OpenThread
