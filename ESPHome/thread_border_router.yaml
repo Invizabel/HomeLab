@@ -30,10 +30,7 @@ wifi:
 
 openthread:
   border_router: {}
-  device_type: FTD
-  channel: 13
   network_name: OpenThread
-  pan_id: !secret pan_id
-  ext_pan_id: !secret ext_pan_id
-  pskc: !secret pskc
   network_key: !secret thread_network_key # python3 -c 'import secrets; print("0x" + secrets.token_hex(16))'
+  tlv: !secret tlv
+  force_dataset: true
