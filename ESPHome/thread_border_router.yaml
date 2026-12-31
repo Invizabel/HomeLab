@@ -17,8 +17,7 @@ ota:
     encryption:
     
 network:
-  enable_ipv4: true # Enable so Home Assistant can talk to our esp32-c6 microcontroller
-  enable_ipv6: true # Enable because Thread requires this
+  enable_ipv6: true
 
 wifi:
   ssid: !secret wifi_ssid
